@@ -53,9 +53,7 @@ To use the AI features, you need a Google Gemini API Key.
 
 ### Environment Configuration
 The application expects an environment variable `API_KEY`.
-- **Local/CI**: Ensure `process.env.API_KEY` is accessible.
-- **Vercel/Netlify**: Set `API_KEY` in the project's Environment Variables settings.
-- **AI Studio**: The app is designed to work seamlessly with the Gemini API.
+
 
 ### Project Structure
 - `index.html`: Main entry point with import maps.
